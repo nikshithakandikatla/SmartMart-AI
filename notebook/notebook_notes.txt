@@ -1,0 +1,7 @@
+SmartMart AI Notebook Folder
+
+This project was developed using Python scripts (analysis.py)
+instead of Jupyter Notebook.
+
+Dataset analysis, visualization, and forecasting were
+performed through Python code.
